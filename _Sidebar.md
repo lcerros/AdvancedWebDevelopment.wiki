@@ -1,5 +1,5 @@
 I am a sidebar!
 
 * [[Installation]]
-  *[[Installation#Contribute]]
+  *[[Installation#contribute]]
 *[link to repsitory]<https://github/com/axilleas/github-essentials>
